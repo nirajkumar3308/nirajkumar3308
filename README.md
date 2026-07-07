@@ -64,9 +64,7 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirajkumar3308&theme=github_dark"/>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nirajkumar3308&theme=tokyonight&hide_border=true" />
-</p>
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirajkumar3308&theme=tokyonight" />
 </p>
