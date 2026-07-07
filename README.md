@@ -61,9 +61,6 @@
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=nirajkumar3308&layout=compact&theme=github_dark&hide_border=true" height="170"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirajkumar3308&theme=github_dark"/>
-</p>
 
 
 
