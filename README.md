@@ -65,9 +65,9 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirajkumar3308&theme=github_dark"/>
 </p>
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nirajkumar3308&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirajkumar3308&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://streak-stats.demolab.com?user=nirajkumar3308&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ### 🐍 Contribution Graph
 
