@@ -64,6 +64,9 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirajkumar3308&theme=github_dark"/>
 </p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=nirajkumar3308&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+</p>
 
 ### 🐍 Contribution Graph
 
